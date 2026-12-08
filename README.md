@@ -1,13 +1,12 @@
-- 👋 Hi, I’m @rakibjoarder
-- 🌱 I’m currently learning advanced concepts of Svelte and its ecosystem of frameworks and components
-- 👯 I’m looking to collaborate on Open source projects like Openpesa
-- 🔭 I’m currently working on Flutter | Android | iOS | SvelteKit | Tailwind CSS | Svelte | Firebase | Mongodb.
-- 💬 Ask me about #typescript, #javascript, #dart, #frontenddev, and #mongodb.
-- ⚡ Fun fact: I love food and swimming
-- 😄 Pronouns: He/Him.
+# Hi, I'm Rakib
 
-<!---
-Specialist in Mobile Application & Web Application development. I have experience in Flutter, Dart, SvelteKit, Tailwind CSS, Svelte, Typescript, Javascript Android, Object C, Swift, Php.
---->
+Software developer building web and mobile apps. UI/UX Software Developer at Liquid Analytics in Ontario, Canada.
 
-
+- **Working with:** SvelteKit, Svelte, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Flutter, Dart, Android, iOS, Firebase
+- **Learning:** advanced Svelte and SvelteKit patterns and the wider Svelte ecosystem
+- **Open to:** collaborating on open source projects like Openpesa
+- **Ask me about:** TypeScript, JavaScript, Dart and front-end development
+- **Portfolio:** [rakibjoarder.github.io](https://rakibjoarder.github.io)
+- **LinkedIn:** [rakib-mamun-joarder](https://linkedin.com/in/rakib-mamun-joarder)
+- **Fun fact:** I love food and swimming
+- **Pronouns:** he/him
